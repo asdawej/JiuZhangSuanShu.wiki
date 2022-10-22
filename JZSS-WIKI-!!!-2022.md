@@ -15,6 +15,7 @@ As we all know, China is a great country and civilization with a long history an
 
 This repository is aiming to take these algorithms into the world of codes. Wiki are used to give the references to these algorithms.
 
+---
 >从此页往后，暂时只提供中文版本，如有翻译合作或想法推荐，请联系guyj22@mails.tsinghua.edu.cn；如果有共同创造的愿想，也请联系。
 >
 >From this, only Chinese are provided right now; any cooperation or translation, please email to guyj22@mails.tsinghau.edu.cn.
