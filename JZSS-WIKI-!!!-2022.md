@@ -9,7 +9,7 @@ __author__='https://github.com/asdawej/'
 
 众所周知，中国有着悠久的历史和先进的科学技术。《九章算术》是中国古代劳动人民的光辉灿烂的思想结晶，与西方的《几何原本》齐名。
 
-As we all know, China is a great country and civilization with a long history and well-developed science and technology. *JiuZhangSuanShu* is the brilliant Fruit-of-Thoughts of the ancient Chinese working people and is as known as *Euclidean Elements* in the West.
+As we all know, China is a great country and civilization with a long history and well-developed science and technology. *JiuZhangSuanShu* is the brilliant Fruit-of-Thoughts of the ancient Chinese working people and is as well-known as *Euclidean Elements* in the West.
 
 本项目旨在将这本伟大的书籍搬上电脑。Wiki用于收录各算法的记载。
 
