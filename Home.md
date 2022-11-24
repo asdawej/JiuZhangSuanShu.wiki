@@ -6,6 +6,6 @@ Here is the menu:
 > [卷一 方田](https://github.com/asdawej/JiuZhangSuanShu/wiki/%E5%8D%B7%E4%B8%80-%E6%96%B9%E7%94%B0)
 
 ***
-Want to have a feedback? Go to [Chatting&Communicating Zone](https://github.com/asdawej/JiuZhangSuanShu/wiki/Chatting&Communicating-Zone)
-
 Want to contact to me? Email to guyj22@mails.tsinghua.edu.cn
+
+The mainpage of mine is [asdawej's space](https://asdawej.github.io)
